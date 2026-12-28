@@ -135,7 +135,7 @@ function App() {
         </Snackbar>
 
         <Typography variant="h4" gutterBottom>
-          Team Overview
+          Team Workload Management Dashboard
         </Typography>
 
         {/* Viewer / Editor Mode */}
