@@ -131,3 +131,55 @@ src/
 ├── App.tsx
 ├── main.tsx
 └── theme.ts
+```
+
+## Installation and Setup
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/venkatasatish23/Team-Workload-Dashboard-.
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd Team-Workload-DashBoard
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+## Testing
+
+Run the test suite using:
+
+```bash
+npm test -- --run
+```
+
+## Build
+
+Create a production build using:
+
+```bash
+npm run build
+```
+
+## API
+
+This project uses the [JSONPlaceholder API](https://jsonplaceholder.typicode.com/) to retrieve sample users, todos, posts, and comments.
+
+## Repository
+
+[Team Workload Dashboard – GitHub](https://github.com/venkatasatish23/Team-Workload-Dashboard-.)
+
