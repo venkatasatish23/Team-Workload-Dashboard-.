@@ -135,7 +135,7 @@ function App() {
         </Snackbar>
 
         <Typography variant="h4" gutterBottom>
-          Team Workload Management Dashboard - Search Feature
+          Team Workload Dashboard - Clone Practice
         </Typography>
 
         {/* Viewer / Editor Mode */}
